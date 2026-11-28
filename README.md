@@ -11,7 +11,7 @@ pinned: false
 
 # LipiVAE: Disentangled Conditional β-TCVAE for Controllable Devanagari Handwriting Generation to Augment Low-Resource Indic OCR
 
-**KISHORE K · RA2612052010004 · CAC Assignment: Generative AI Architectures**
+**SUJANA PRIYA P · 2548054 · CAC Assignment: Applied Generative AI**
 
 🔗 **Live demo:** https://huggingface.co/spaces/YOUR-HF-USERNAME/LipiVAE
 📄 **Full report (Phases 1–4):** [`docs/LipiVAE_Complete_Report_Phases_1-4.docx`](docs/LipiVAE_Complete_Report_Phases_1-4.docx)
